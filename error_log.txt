@@ -1,0 +1,16 @@
+2026-01-29 22:08:11,783 - ERROR - Simulation error: float division by zero
+Traceback (most recent call last):
+  File "E:\Elevate Labs (Yash)\Python Task 9\error_handling.py", line 74, in simulate_errors
+    print("Result:", a / b)
+                     ~~^~~
+ZeroDivisionError: float division by zero
+2026-01-29 22:08:11,809 - ERROR - Simulation error: could not convert string to float: 'abc'
+Traceback (most recent call last):
+  File "E:\Elevate Labs (Yash)\Python Task 9\error_handling.py", line 68, in simulate_errors
+    a = float(case[0])
+ValueError: could not convert string to float: 'abc'
+2026-01-29 22:08:11,811 - ERROR - Simulation error: Negative numbers not allowed in test case!
+Traceback (most recent call last):
+  File "E:\Elevate Labs (Yash)\Python Task 9\error_handling.py", line 72, in simulate_errors
+    raise NegativeNumberError("Negative numbers not allowed in test case!")
+NegativeNumberError: Negative numbers not allowed in test case!
